@@ -1,0 +1,2 @@
+===========TRIGNOMETRIC TABLE===========Angle |     sin |     cos |     tan
+--------------------------------
